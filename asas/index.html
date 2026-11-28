@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ringkasan Materi ASAS PAIBP Kelas IV - Tahun Pelajaran 2026/2027</title>
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Ringkasan Materi ASAS PAIBP Kelas IV (2026/2027)">
+    <meta property="og:description" content="Bahan Pembelajaran Terstruktur Per Elemen untuk Peserta Didik Kelas IV Sekolah Dasar: Al-Qur'an Hadis, Akidah, Akhlak, Fikih, dan Sejarah Peradaban Islam.">
+    <meta property="og:image" content="https://kelas3pai.vercel.app/sifatwajiballah/logo_sekolah.png">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ringkasan Materi ASAS PAIBP Kelas IV (2026/2027)">
+    <meta name="twitter:description" content="Bahan Pembelajaran Terstruktur Per Elemen untuk Peserta Didik Kelas IV Sekolah Dasar.">
+    <meta name="twitter:image" content="https://kelas3pai.vercel.app/sifatwajiballah/logo_sekolah.png">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <!-- Arabic Font for Quranic verses/examples -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --sky-primary: #0ea5e9;
+            --sky-dark: #0284c7;
+            --sky-light: #e0f2fe;
+            --sky-soft: #f0f9ff;
+            --sun-yellow: #facc15;
+            --sun-amber: #eab308;
+            --sun-light: #fef9c3;
+            --sun-soft: #fefce8;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+        }
+
+        /* Mobile-First Base Styles */
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f4f9fd;
+            color: var(--text-dark);
+            line-height: 1.65;
+            font-size: 0.95rem;
+            overflow-x: hidden;
+        }
+
+        .arabic {
+            font-family: 'Amiri', serif;
+            font-size: 1.35rem;
+            direction: rtl;
+            line-height: 1.95;
+        }
+
+        /* Hero Banner (Mobile-First) */
+        .hero-header {
+            background: linear-gradient(135deg, #0284c7 0%, #38bdf8 100%);
+            color: white;
+            border-radius: 0 0 24px 24px;
+            padding: 1.75rem 1rem 2.75rem;
+            box-shadow: 0 8px 20px -5px rgba(2, 132, 199, 0.25);
+        }
+
+        .hero-badge {
+            background-color: var(--sun-yellow);
+            color: #422006;
+            font-weight: 700;
+            border-radius: 18px;
+            padding: 0.35rem 0.85rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.78rem;
+            box-shadow: 0 4px 10px rgba(250, 204, 21, 0.35);
+        }
+
+        .hero-meta-badge {
+            font-size: 0.78rem;
+            padding: 0.4rem 0.85rem;
+        }
+
+        /* Filter Navigation Dropdown (Mobile-First) */
+        .nav-filter-wrapper {
+            margin-top: -1.5rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .filter-bar {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 0.85rem;
+            box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+            border: 2px solid var(--sky-light);
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .select-elemen-wrapper {
+            position: relative;
+            width: 100%;
+        }
+
+        .select-elemen-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--sky-primary);
+            pointer-events: none;
+            font-size: 0.95rem;
+        }
+
+        .select-elemen {
+            border-radius: 18px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 0.62rem 2.25rem 0.62rem 2.5rem;
+            border: 2px solid #bae6fd;
+            color: var(--text-dark);
+            background-color: var(--sky-soft);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .select-elemen:focus {
+            background-color: #ffffff;
+            border-color: var(--sky-primary);
+            box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.15);
+        }
+
+        .btn-print {
+            border-radius: 18px;
+            background-color: var(--sun-yellow);
+            color: #422006;
+            font-weight: 700;
+            font-size: 0.88rem;
+            border: none;
+            padding: 0.62rem 1.2rem;
+            width: 100%;
+            transition: all 0.2s ease;
+        }
+
+        .btn-print:hover {
+            background-color: var(--sun-amber);
+            color: #422006;
+        }
+
+        /* Main Element Cards */
+        .elemen-card {
+            background: #ffffff;
+            border-radius: 20px;
+            border: 2px solid var(--sky-light);
+            box-shadow: 0 8px 20px -6px rgba(14, 165, 233, 0.12);
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+        }
+
+        .elemen-header {
+            background: linear-gradient(90deg, var(--sky-light) 0%, var(--sun-soft) 100%);
+            padding: 1rem 1.15rem;
+            border-bottom: 2px solid var(--sky-light);
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+        }
+
+        .elemen-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 18px;
+            background-color: var(--sky-primary);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 10px rgba(14, 165, 233, 0.25);
+            flex-shrink: 0;
+        }
+
+        .elemen-body {
+            padding: 1rem;
+        }
+
+        /* Sub-topic Boxes */
+        .sub-card {
+            background-color: var(--sky-soft);
+            border: 1.5px solid #bae6fd;
+            border-radius: 18px;
+            padding: 1rem;
+            height: 100%;
+        }
+
+        .sub-card-yellow {
+            background-color: var(--sun-soft);
+            border: 1.5px solid #fde047;
+            border-radius: 18px;
+            padding: 1rem;
+            height: 100%;
+        }
+
+        .sub-title {
+            font-weight: 700;
+            font-size: 0.98rem;
+            color: var(--sky-dark);
+            margin-bottom: 0.65rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+            line-height: 1.4;
+        }
+
+        .sub-title i {
+            margin-top: 0.2rem;
+        }
+
+        .sub-card-yellow .sub-title {
+            color: #854d0e;
+        }
+
+        /* Custom Table */
+        .table-custom {
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1.5px solid #bae6fd;
+            background: white;
+        }
+
+        .table-custom thead {
+            background-color: var(--sky-primary);
+            color: white;
+        }
+
+        .table-custom th, .table-custom td {
+            padding: 0.6rem 0.7rem;
+            vertical-align: middle;
+            font-size: 0.86rem;
+        }
+
+        /* Tip / Highlight Box */
+        .tip-box {
+            background-color: var(--sun-light);
+            border-left: 5px solid var(--sun-amber);
+            border-radius: 18px;
+            padding: 0.85rem 1rem;
+            font-size: 0.88rem;
+            color: #422006;
+        }
+
+        .check-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 0;
+        }
+
+        .check-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.55rem;
+        }
+
+        .check-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .check-list li i {
+            position: absolute;
+            left: 0;
+            top: 0.28rem;
+            color: var(--sky-primary);
+        }
+
+        .sub-card-yellow .check-list li i {
+            color: #ca8a04;
+        }
+
+        /* CTA Latihan Soal Card */
+        .cta-quiz-card {
+            background: linear-gradient(135deg, #0284c7 0%, #0ea5e9 100%);
+            border-radius: 20px;
+            padding: 1.5rem 1.25rem;
+            color: #ffffff;
+            text-align: center;
+            box-shadow: 0 12px 24px -6px rgba(2, 132, 199, 0.35);
+            border: 2px solid #7dd3fc;
+        }
+
+        .btn-latihan {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            background-color: var(--sun-yellow);
+            color: #422006;
+            font-weight: 800;
+            font-size: 1rem;
+            padding: 0.85rem 1.75rem;
+            border-radius: 18px;
+            text-decoration: none;
+            box-shadow: 0 6px 16px rgba(250, 204, 21, 0.45);
+            transition: all 0.2s ease;
+            width: 100%;
+        }
+
+        .btn-latihan:hover {
+            background-color: var(--sun-amber);
+            color: #422006;
+            transform: translateY(-2px);
+        }
+
+        /* Progressive Enhancements for Tablet & Desktop (min-width) */
+        @media (min-width: 768px) {
+            body {
+                font-size: 1rem;
+            }
+            .arabic {
+                font-size: 1.45rem;
+            }
+            .hero-header {
+                border-radius: 0 0 28px 28px;
+                padding: 2.5rem 1.5rem 3.5rem;
+            }
+            .filter-bar {
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+                padding: 0.85rem 1rem;
+            }
+            .select-elemen-wrapper {
+                max-width: 380px;
+            }
+            .btn-print {
+                width: auto;
+                padding: 0.62rem 1.35rem;
+            }
+            .elemen-header {
+                padding: 1.25rem 1.5rem;
+            }
+            .elemen-body {
+                padding: 1.5rem;
+            }
+            .sub-card, .sub-card-yellow {
+                padding: 1.25rem;
+            }
+            .btn-latihan {
+                width: auto;
+                padding: 0.9rem 2.25rem;
+            }
+        }
+
+        @media print {
+            body {
+                background-color: white;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .elemen-card {
+                break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #cbd5e1;
+            }
+            .hero-header {
+                background: #0284c7 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Header -->
+    <header class="hero-header">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <span class="hero-badge">
+                    <i class="fa-solid fa-star"></i> Kisi-Kisi ASAS 2026/2027
+                </span>
+                <span class="badge rounded-pill bg-white text-primary fw-semibold hero-meta-badge">
+                    <i class="fa-regular fa-clock me-1"></i> 120 Menit &bull; 35 Butir Soal
+                </span>
+            </div>
+            <h1 class="mb-1" style="font-weight: 800; font-size: clamp(1.35rem, 3.5vw, 2.15rem);">
+                Ringkasan Materi Pendidikan Agama Islam &amp; Budi Pekerti
+            </h1>
+            <p class="mb-0 opacity-90" style="font-size: 0.92rem;">
+                Bahan Pembelajaran Terstruktur Per Elemen untuk Peserta Didik Kelas IV Sekolah Dasar
+            </p>
+        </div>
+    </header>
+
+    <!-- Navigation Filter (Dropdown) -->
+    <div class="container nav-filter-wrapper no-print">
+        <div class="filter-bar">
+            <div class="select-elemen-wrapper">
+                <i class="fa-solid fa-filter select-elemen-icon"></i>
+                <select id="elemenSelect" class="form-select select-elemen" aria-label="Pilih Elemen Materi">
+                    <option value="all" selected>Semua Elemen Pembelajaran (5 Elemen)</option>
+                    <option value="alquran">1. Elemen Al-Qur'an Hadis</option>
+                    <option value="akidah">2. Elemen Akidah</option>
+                    <option value="akhlak">3. Elemen Akhlak</option>
+                    <option value="fikih">4. Elemen Fikih</option>
+                    <option value="spi">5. Elemen Sejarah Peradaban Islam</option>
+                </select>
+            </div>
+            <button class="btn btn-print" onclick="window.print()">
+                <i class="fa-solid fa-print me-1"></i> Cetak Dokumen
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container my-4">
+
+        <!-- ELEMEN 1: AL-QUR'AN HADIS -->
+        <section class="elemen-card" data-category="alquran">
+            <div class="elemen-header">
+                <div class="elemen-icon">
+                    <i class="fa-solid fa-book-quran"></i>
+                </div>
+                <div>
+                    <span class="text-uppercase fw-bold text-primary small">Elemen 1</span>
+                    <h2 class="h5 h4-md fw-bold mb-0">Al-Qur'an Hadis</h2>
+                </div>
+            </div>
+
+            <div class="elemen-body">
+                <div class="row g-3">
+                    <!-- Huruf Hijaiyah Bersambung -->
+                    <div class="col-12 col-lg-6">
+                        <div class="sub-card">
+                            <div class="sub-title">
+                                <i class="fa-solid fa-pen-nib"></i>
+                                <span>1. Kaidah Penulisan Huruf Hijaiyah Bersambung</span>
+                            </div>
+                            <p class="small text-muted mb-2">
+                                Dalam penulisan kata berbahasa Arab, bentuk huruf hijaiyah mengalami perubahan menyesuaikan letaknya (di awal, di tengah, atau di akhir kata).
+                            </p>
+                            <ul class="check-list small">
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <strong>Enam Huruf yang Tidak Dapat Menyambung ke Kiri (Huruf Sesudahnya):</strong>
+                                    <span class="arabic fw-bold text-primary d-block my-1 text-center bg-white rounded-4 py-1 border">ا &nbsp; د &nbsp; ذ &nbsp; ر &nbsp; ز &nbsp; و</span>
+                                    Keenam huruf tersebut hanya dapat disambung dengan huruf sebelumnya, namun tidak dapat disambung dengan huruf setelahnya.
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <strong>Huruf Hijaiyah Lainnya:</strong> Dapat disambung baik di awal, di tengah, maupun di akhir kata (contohnya: <span class="arabic">سـ ـسـ ـس</span>, <span class="arabic">مـ ـمـ ـم</span>).
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Hukum Bacaan Idgham -->
+                    <div class="col-12 col-lg-6">
+                        <div class="sub-card-yellow">
+                            <div class="sub-title">
+                                <i class="fa-solid fa-volume-high"></i>
+                                <span>2. Hukum Bacaan Idgham Bigunnah &amp; Bilagunnah</span>
+                            </div>
+                            <p class="small mb-2">
+                                <strong>Idgham</strong> berarti meleburkan atau memasukkan bunyi <strong>Nun Sukun (<span class="arabic fs-6">نْ</span>)</strong> atau <strong>Tanwin (<span class="arabic fs-6">ـً ـٍ ـٌ</span>)</strong> ke dalam huruf sesudahnya:
+                            </p>
+                            <div class="table-responsive">
+                                <table class="table table-sm table-custom mb-0">
+                                    <thead>
+                                        <tr>
+                                            <th>Jenis Idgham</th>
+                                            <th>Cara Membaca</th>
+                                            <th>Huruf</th>
+                                            <th>Contoh</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Idgham Bigunnah</strong></td>
+                                            <td>Melebur <strong>disertai dengung</strong> (2 harakat)</td>
+                                            <td class="arabic fw-bold text-primary">ي ن م و<br><small class="text-muted" style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.72rem;">(Yanmu)</small></td>
+                                            <td class="arabic">مَنْ يَّقُوْلُ</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Idgham Bilagunnah</strong></td>
+                                            <td>Melebur <strong>tanpa dengung</strong> (jelas)</td>
+                                            <td class="arabic fw-bold text-warning-emphasis">ل ر<br><small class="text-muted" style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.72rem;">(Lam, Ra)</small></td>
+                                            <td class="arabic">مِنْ رَّبِّهِمْ</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Surah An-Nashr -->
+                    <div class="col-12">
+                        <div class="sub-card">
+                            <div class="sub-title">
+                                <i class="fa-solid fa-star-and-crescent"></i>
+                                <span>3. Mengenal Surah An-Nashr</span>
+                            </div>
+                            <div class="row g-3 align-items-center">
+                                <div class="col-12 col-md-6">
+                                    <div class="bg-white p-3 rounded-4 border border-info-subtle">
+                                        <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-2 gap-2">
+                                            <span class="badge bg-primary rounded-pill flex-shrink-0">Ayat 1</span>
+                                            <span class="arabic fw-bold text-end">إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ</span>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-2 gap-2">
+                                            <span class="badge bg-primary rounded-pill flex-shrink-0">Ayat 2</span>
+                                            <span class="arabic fw-bold text-end">وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا</span>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center gap-2">
+                                            <span class="badge bg-primary rounded-pill flex-shrink-0">Ayat 3</span>
+                                            <span class="arabic fw-bold text-end">فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <div class="tip-box mb-2">
+                                        <i class="fa-solid fa-circle-info me-1 text-warning"></i>
+                                        <strong>Keterangan Pokok Surah:</strong> Nama <em>An-Nashr</em> memiliki arti <strong>"Pertolongan"</strong>. Surah ini merupakan surah ke-110 dalam Al-Qur'an dan terdiri atas <strong>3 ayat</strong>.
+                                    </div>
+                                    <ul class="check-list small">
+                                        <li><i class="fa-solid fa-circle-check"></i> <strong>Kandungan Utama:</strong> Menjelaskan datangnya pertolongan Allah Swt. dan kemenangan umat Islam (peristiwa <em>Fathu Makkah</em>).</li>
+                                        <li><i class="fa-solid fa-circle-check"></i> <strong>Perintah kepada Orang Beriman:</strong> Apabila memperoleh pertolongan dan keberhasilan, hendaknya senantiasa <strong>bertasbih memuji Allah Swt.</strong> dan <strong>memohon ampunan (beristigfar)</strong> kepada-Nya.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ELEMEN 2: AKIDAH -->
+        <section class="elemen-card" data-category="akidah">
+            <div class="elemen-header">
+                <div class="elemen-icon">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                <div>
+                    <span class="text-uppercase fw-bold text-primary small">Elemen 2</span>
+                    <h2 class="h5 h4-md fw-bold mb-0">Akidah &mdash; Mengenal Empat Asmaulhusna</h2>
+                </div>
+            </div>
+
+            <div class="elemen-body">
+                <p class="small text-muted mb-3">
+                    <strong>Asmaulhusna</strong> adalah nama-nama Allah Swt. yang baik lagi indah, yang mencerminkan sifat-sifat kesempurnaan-Nya. Berikut empat Asmaulhusna yang dipelajari beserta maknanya:
+                </p>
+                <div class="row g-3">
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="sub-card">
+                            <div class="sub-title">
+                                <span>1. Al-Ghaffar</span>
+                            </div>
+                            <div class="arabic text-center fw-bold text-primary mb-2">اَلْغَفَّارُ</div>
+                            <p class="small mb-0">
+                                Artinya <strong>Allah Maha Pengampun</strong>. Allah Swt. senantiasa mengampuni dosa hamba-hamba-Nya yang bersungguh-sungguh memohon ampun dan bertobat.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="sub-card-yellow">
+                            <div class="sub-title">
+                                <span>2. Al-Wahhab</span>
+                            </div>
+                            <div class="arabic text-center fw-bold text-warning-emphasis mb-2">اَلْوَهَّابُ</div>
+                            <p class="small mb-0">
+                                Artinya <strong>Allah Maha Pemberi Karunia</strong>. Allah Swt. melimpahkan nikmat dan rezeki kepada seluruh makhluk-Nya secara terus-menerus tanpa mengharap balasan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="sub-card">
+                            <div class="sub-title">
+                                <span>3. Al-Fattah</span>
+                            </div>
+                            <div class="arabic text-center fw-bold text-primary mb-2">اَلْفَتَّاحُ</div>
+                            <p class="small mb-0">
+                                Artinya <strong>Allah Maha Pembuka Rahmat / Jalan Keluar</strong>. Allah Swt. membukakan pintu rahmat, ilmu, rezeki, serta jalan keluar atas setiap kesulitan hamba-Nya.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="sub-card-yellow">
+                            <div class="sub-title">
+                                <span>4. Al-Latif</span>
+                            </div>
+                            <div class="arabic text-center fw-bold text-warning-emphasis mb-2">اَللَّطِيْفُ</div>
+                            <p class="small mb-0">
+                                Artinya <strong>Allah Maha Lembut / Maha Halus</strong>. Kasih sayang dan pertolongan Allah Swt. diberikan dengan penuh kelembutan serta menjangkau hal-hal yang paling tersembunyi.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ELEMEN 3: AKHLAK -->
+        <section class="elemen-card" data-category="akhlak">
+            <div class="elemen-header">
+                <div class="elemen-icon">
+                    <i class="fa-solid fa-hands-holding-heart"></i>
+                </div>
+                <div>
+                    <span class="text-uppercase fw-bold text-primary small">Elemen 3</span>
+                    <h2 class="h5 h4-md fw-bold mb-0">Akhlak &mdash; Keteladanan Asmaulhusna &amp; Akhlak Mulia dalam Keluarga</h2>
+                </div>
+            </div>
+
+            <div class="elemen-body">
+                <div class="row g-3">
+                    <!-- Penerapan Asmaulhusna -->
+                    <div class="col-12 col-lg-6">
+                        <div class="sub-card">
+                            <div class="sub-title">
+                                <i class="fa-solid fa-sparkles"></i>
+                                <span>1. Meneladani Asmaulhusna dalam Keseharian</span>
+                            </div>
+                            <ul class="check-list small">
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Meneladani Al-Ghaffar:</strong> Memiliki sifat pemaaf, tidak menyimpan dendam, serta lapang dada memaafkan kesalahan teman sebelum ia meminta maaf.</li>
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Meneladani Al-Wahhab:</strong> Gemar berbagi dan memberi bantuan kepada sesama dengan tulus ikhlas tanpa mengharap pujian maupun imbalan.</li>
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Meneladani Al-Fattah:</strong> Bersikap optimis, tekun berikhtiar, dan tidak mudah berputus asa ketika menghadapi kesulitan belajar maupun ujian hidup.</li>
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Meneladani Al-Latif:</strong> Bertutur kata sopan, bersikap lemah lembut, santun, dan tidak menyakiti perasaan orang lain.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Birrul Walidain -->
+                    <div class="col-12 col-lg-6">
+                        <div class="sub-card-yellow">
+                            <div class="sub-title">
+                                <i class="fa-solid fa-person-breastfeeding"></i>
+                                <span>2. Birrul Walidain (Berbakti kepada Kedua Orang Tua)</span>
+                            </div>
+                            <p class="small mb-2">
+                                <strong>Birrul Walidain</strong> artinya <strong>berbakti dan berbuat baik kepada kedua orang tua</strong> (ayah dan ibu) sebagai wujud ketaatan kepada perintah Allah Swt.
+                            </p>
+                            <ul class="check-list small">
+                                <li><i class="fa-solid fa-circle-check"></i> Mematuhi nasihat dan perintah orang tua selama tidak bertentangan dengan ajaran agama.</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Berbicara dengan nada rendah, santun, dan tidak membentak atau mengucapkan kata kasar.</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Membantu pekerjaan orang tua di rumah sesuai kemampuan dengan ikhlas.</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Mendoakan kebaikan dan ampunan bagi kedua orang tua setiap selesai salat.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Akhlak kepada Saudara, Kerabat, dan Keharmonisan Keluarga -->
+                    <div class="col-12">
+                        <div class="sub-card bg-white border-info-subtle">
+                            <div class="sub-title">
+                                <i class="fa-solid fa-people-group"></i>
+                                <span>3. Akhlak kepada Saudara, Kerabat, dan Menjaga Keharmonisan Keluarga</span>
+                            </div>
+                            <div class="row g-3 small">
+                                <div class="col-12 col-md-4">
+                                    <div class="p-3 rounded-4 bg-light border h-100">
+                                        <h6 class="fw-bold text-primary mb-2"><i class="fa-solid fa-children me-1"></i> Akhlak kepada Saudara</h6>
+                                        <p class="mb-0">Menghormati kakak, menyayangi adik, bersedia berbagi mainan maupun makanan, serta saling membantu apabila saudara mengalami kesulitan.</p>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <div class="p-3 rounded-4 bg-light border h-100">
+                                        <h6 class="fw-bold text-warning-emphasis mb-2"><i class="fa-solid fa-address-book me-1"></i> Akhlak kepada Kerabat</h6>
+                                        <p class="mb-0"><strong>Kerabat</strong> adalah sanak saudara yang memiliki hubungan kekeluargaan atau pertalian darah (seperti kakek, nenek, paman, bibi, dan sepupu). Kita wajib menjaga silaturahmi, menyapa dengan ramah, dan saling menghormati.</p>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <div class="p-3 rounded-4 bg-light border h-100">
+                                        <h6 class="fw-bold text-primary mb-2"><i class="fa-solid fa-house-chimney-heart me-1"></i> Keharmonisan Keluarga</h6>
+                                        <p class="mb-0">Diciptakan dengan sikap saling menghargai, mengalah demi kebaikan bersama, berdiskusi dengan kepala dingin saat terjadi perbedaan pendapat, serta saling memaafkan apabila timbul perselisihan.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ELEMEN 4: FIKIH -->
+        <section class="elemen-card" data-category="fikih">
+            <div class="elemen-header">
+                <div class="elemen-icon">
+                    <i class="fa-solid fa-mosque"></i>
+                </div>
+                <div>
+                    <span class="text-uppercase fw-bold text-primary small">Elemen 4</span>
+                    <h2 class="h5 h4-md fw-bold mb-0">Fikih &mdash; Ketentuan dan Waktu Salat Sunah</h2>
+                </div>
+            </div>
+
+            <div class="elemen-body">
+                <div class="row g-3">
+                    <!-- Salat Sunah Rawatib -->
+                    <div class="col-12 col-lg-6">
+                        <div class="sub-card">
+                            <div class="sub-title">
+                                <i class="fa-solid fa-clock-rotate-left"></i>
+                                <span>1. Salat Sunah Rawatib (Qabliyah &amp; Ba'diyah)</span>
+                            </div>
+                            <p class="small mb-2">
+                                <strong>Salat Sunah Rawatib</strong> adalah salat sunah yang dikerjakan <strong>mengiringi salat fardu lima waktu</strong>, baik sebelum maupun sesudahnya.
+                            </p>
+                            <ul class="check-list small">
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Salat Rawatib Qabliyah:</strong> Salat sunah rawatib yang dikerjakan <strong>sebelum</strong> melaksanakan salat fardu (misalnya 2 rakaat sebelum Subuh atau sebelum Zuhur).</li>
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Salat Rawatib Ba'diyah:</strong> Salat sunah rawatib yang dikerjakan <strong>sesudah</strong> melaksanakan salat fardu (misalnya 2 rakaat sesudah Zuhur, Magrib, atau Isya).</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Salat Duha dan Salat Tahajud -->
+                    <div class="col-12 col-lg-6">
+                        <div class="sub-card-yellow">
+                            <div class="sub-title">
+                                <i class="fa-solid fa-sun"></i>
+                                <span>2. Perbedaan Waktu Salat Duha dan Salat Tahajud</span>
+                            </div>
+                            <div class="table-responsive">
+                                <table class="table table-sm table-custom mb-0">
+                                    <thead>
+                                        <tr>
+                                            <th>Nama Salat</th>
+                                            <th>Waktu Pelaksanaan</th>
+                                            <th>Keterangan</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Salat Duha</strong></td>
+                                            <td>Pada <strong>pagi hari</strong>, sejak matahari terbit naik setinggi tombak (sekitar pukul 07.00) hingga menjelang waktu Zuhur.</td>
+                                            <td>Minimal 2 rakaat, dilaksanakan tanpa tidur terlebih dahulu.</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Salat Tahajud</strong></td>
+                                            <td>Pada <strong>malam hari</strong> setelah salat Isya hingga menjelang terbit fajar (Subuh), <strong>setelah bangun tidur</strong>.</td>
+                                            <td>Waktu paling utama adalah pada sepertiga malam terakhir.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ELEMEN 5: SEJARAH PERADABAN ISLAM -->
+        <section class="elemen-card" data-category="spi">
+            <div class="elemen-header">
+                <div class="elemen-icon">
+                    <i class="fa-solid fa-landmark"></i>
+                </div>
+                <div>
+                    <span class="text-uppercase fw-bold text-primary small">Elemen 5</span>
+                    <h2 class="h5 h4-md fw-bold mb-0">Sejarah Peradaban Islam &mdash; Awal Kerasulan &amp; Dakwah Nabi Muhammad saw.</h2>
+                </div>
+            </div>
+
+            <div class="elemen-body">
+                <div class="row g-3">
+                    <!-- Awal Kerasulan -->
+                    <div class="col-12 col-md-6">
+                        <div class="sub-card">
+                            <div class="sub-title">
+                                <i class="fa-solid fa-mountain"></i>
+                                <span>1. Peristiwa Awal Kerasulan Nabi Muhammad saw.</span>
+                            </div>
+                            <ul class="check-list small">
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Tempat Menerima Wahyu Pertama:</strong> Di <strong>Gua Hira</strong> (terletak di Jabal Nur, Kota Makkah) ketika Nabi Muhammad saw. sedang bertahannus (menyendiri untuk beribadah dan merenung).</li>
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Waktu &amp; Peristiwa:</strong> Pada malam 17 Ramadan saat Nabi berusia 40 tahun, Malaikat Jibril menyampaikan wahyu pertama, yakni <strong>Surah Al-'Alaq ayat 1–5</strong>.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Dakwah Sirriyah dan Jahriyah -->
+                    <div class="col-12 col-md-6">
+                        <div class="sub-card-yellow">
+                            <div class="sub-title">
+                                <i class="fa-solid fa-route"></i>
+                                <span>2. Strategi Dakwah Sirriyah dan Jahriyah</span>
+                            </div>
+                            <ul class="check-list small">
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Dakwah Sirriyah (Sembunyi-Sembunyi):</strong> Dilakukan selama sekitar 3 tahun kepada keluarga dan sahabat terdekat (seperti Siti Khadijah, Abu Bakar Ash-Shiddiq, Ali bin Abi Thalib, dan Zaid bin Haritsah) agar fondasi iman umat Islam kuat terlebih dahulu.</li>
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Dakwah Jahriyah (Terang-Terangan):</strong> Dilakukan secara terbuka kepada seluruh masyarakat Makkah setelah turun perintah Allah Swt. (Surah Al-Hijr ayat 94).</li>
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Hikmah Tahapan Dakwah:</strong> Mengajarkan bahwa setiap perjuangan kebaikan memerlukan perencanaan yang matang, bertahap, penuh kebijaksanaan, serta kehati-hatian.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Ketabahan Rasulullah -->
+                    <div class="col-12">
+                        <div class="sub-card bg-white border-info-subtle">
+                            <div class="sub-title">
+                                <i class="fa-solid fa-shield-heart"></i>
+                                <span>3. Ketabahan dan Sifat Teladan Rasulullah saw. dalam Berdakwah</span>
+                            </div>
+                            <p class="small mb-2">
+                                Dalam menyampaikan dakwah Islam, Nabi Muhammad saw. menghadapi berbagai rintangan, cemoohan, hingga ancaman dari kaum kafir Quraisy. Namun, beliau tetap menghadapinya dengan akhlak mulia yang patut kita teladani:
+                            </p>
+                            <div class="row g-2 small">
+                                <div class="col-12 col-md-4">
+                                    <div class="p-3 rounded-4 bg-light border h-100">
+                                        <strong class="text-primary d-block mb-1"><i class="fa-solid fa-check-circle me-1"></i> Sabar dan Tabah</strong>
+                                        Tidak mengeluh ataupun menyerah meskipun mendapat ejekan, gangguan, dan penolakan saat berbuat kebaikan.
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <div class="p-3 rounded-4 bg-light border h-100">
+                                        <strong class="text-warning-emphasis d-block mb-1"><i class="fa-solid fa-check-circle me-1"></i> Pemaaf dan Tidak Membalas Keburukan</strong>
+                                        Memaafkan orang-orang yang menyakiti serta mendoakan mereka agar mendapat hidayah dari Allah Swt.
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <div class="p-3 rounded-4 bg-light border h-100">
+                                        <strong class="text-primary d-block mb-1"><i class="fa-solid fa-check-circle me-1"></i> Teguh Pendirian &amp; Tawakal</strong>
+                                        Tetap istikamah menjalankan kebenaran serta menyerahkan hasil perjuangan sepenuhnya kepada Allah Swt.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tombol Latihan Soal di Paling Bawah -->
+        <section class="cta-quiz-card no-print mt-4 mb-3">
+            <h3 class="h5 fw-bold mb-1">Sudah Siap Menguji Pemahaman Anda?</h3>
+            <p class="small opacity-90 mb-3">
+                Kerjakan latihan soal interaktif sesuai materi di atas untuk mempersiapkan diri menghadapi Asesmen Sumatif Akhir Semester.
+            </p>
+            <a href="soal.html" class="btn-latihan">
+                <i class="fa-solid fa-pen-to-square"></i>
+                <span>Mulai Latihan Soal</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-3 text-muted small">
+        <div class="container">
+            <p class="mb-0">Ringkasan Materi ASAS PAIBP Kelas IV &bull; Semoga Bermanfaat dalam Mendampingi Belajar Peserta Didik</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS & Dropdown Filter Script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const elemenSelect = document.getElementById('elemenSelect');
+        const cards = document.querySelectorAll('.elemen-card');
+
+        elemenSelect.addEventListener('change', (e) => {
+            const filter = e.target.value;
+            cards.forEach(card => {
+                if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

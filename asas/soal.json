@@ -1,0 +1,712 @@
+[
+  {
+    "id": 1,
+    "elemen": "Al-Qur'an Hadis",
+    "tipe": "pg",
+    "level": "mudah",
+    "stimulus": "Perhatikan tiga huruf hijaiyah berikut: <span class='arabic'>س - م - ع</span>.",
+    "pertanyaan": "Bentuk penulisan bersambung yang tepat dari ketiga huruf hijaiyah tersebut adalah ....",
+    "pilihan": [
+      "<span class='arabic'>سَمِعَ</span>",
+      "<span class='arabic'>سَ مِعَ</span>",
+      "<span class='arabic'>سَمِ عَ</span>"
+    ],
+    "jawaban": "<span class='arabic'>سَمِعَ</span>",
+    "pembahasan": "Huruf Sin (س), Mim (م), dan 'Ain (ع) dapat disambung baik di awal, tengah, maupun akhir kata."
+  },
+  {
+    "id": 2,
+    "elemen": "Al-Qur'an Hadis",
+    "tipe": "pg",
+    "level": "mudah",
+    "stimulus": "Surah An-Nashr merupakan surah ke-110 di dalam Al-Qur'an yang berkaitan dengan peristiwa Fathu Makkah.",
+    "pertanyaan": "Arti nama Surah An-Nashr dan jumlah ayatnya secara berurutan adalah ....",
+    "pilihan": [
+      "Pertolongan dan terdiri atas 3 ayat",
+      "Nikmat yang banyak dan terdiri atas 3 ayat",
+      "Pembukaan dan terdiri atas 5 ayat"
+    ],
+    "jawaban": "Pertolongan dan terdiri atas 3 ayat",
+    "pembahasan": "Surah An-Nashr artinya Pertolongan dan terdiri dari 3 ayat."
+  },
+  {
+    "id": 3,
+    "elemen": "Al-Qur'an Hadis",
+    "tipe": "pg",
+    "level": "sedang",
+    "stimulus": "<table class='table table-bordered table-sm text-center bg-white mb-2'><thead><tr><th>Jenis Hukum Bacaan</th><th>Huruf Tajwid</th></tr></thead><tbody><tr><td>Idgham Bigunnah</td><td class='arabic'>ي ن م و</td></tr><tr><td>Idgham Bilagunnah</td><td>...</td></tr></tbody></table>",
+    "pertanyaan": "Huruf yang tepat untuk melengkapi kolom Idgham Bilagunnah pada tabel di atas adalah ....",
+    "pilihan": [
+      "<span class='arabic'>ل ر</span> (Lam dan Ra)",
+      "<span class='arabic'>ب م</span> (Ba dan Mim)",
+      "<span class='arabic'>ق ط</span> (Qaf dan Tha)"
+    ],
+    "jawaban": "<span class='arabic'>ل ر</span> (Lam dan Ra)",
+    "pembahasan": "Idgham Bilagunnah memiliki dua huruf, yaitu Lam (ل) dan Ra (ر)."
+  },
+  {
+    "id": 4,
+    "elemen": "Al-Qur'an Hadis",
+    "tipe": "pg",
+    "level": "sedang",
+    "stimulus": "Perhatikan lafaz bacaan tajwid berikut: <span class='arabic fw-bold'>مَنْ يَّقُوْلُ</span>. Pada lafaz tersebut terdapat nun sukun bertemu dengan huruf ya' bertasydid.",
+    "pertanyaan": "Cara membaca hukum bacaan Idgham Bigunnah pada lafaz tersebut adalah ....",
+    "pilihan": [
+      "Meleburkan bunyi nun sukun ke huruf ya' disertai dengung selama 2 harakat",
+      "Membaca bunyi nun sukun dengan sangat jelas tanpa mendengung",
+      "Meleburkan bunyi nun sukun ke huruf ya' tanpa disertai dengung"
+    ],
+    "jawaban": "Meleburkan bunyi nun sukun ke huruf ya' disertai dengung selama 2 harakat",
+    "pembahasan": "Idgham Bigunnah dibaca dengan cara meleburkan bunyi nun sukun/tanwin disertai dengung (gunnah) sepanjang 2 harakat."
+  },
+  {
+    "id": 5,
+    "elemen": "Al-Qur'an Hadis",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Perhatikan potongan lafaz Al-Qur'an berikut:<br>1) <span class='arabic'>مِنْ رَّبِّهِمْ</span><br>2) <span class='arabic'>مِنْ وَّلِيٍّ</span><br>3) <span class='arabic'>غَفُوْرٌ رَّحِيْمٌ</span><br>4) <span class='arabic'>يَوْمَئِذٍ يَّصْدُرُ</span>",
+    "pertanyaan": "Pasangan lafaz yang mengandung hukum bacaan Idgham Bilagunnah ditunjukkan oleh nomor ....",
+    "pilihan": [
+      "1 dan 3",
+      "2 dan 4",
+      "1 dan 2"
+    ],
+    "jawaban": "1 dan 3",
+    "pembahasan": "Nomor 1 (nun sukun bertemu ra) dan nomor 3 (tanwin bertemu ra) adalah contoh Idgham Bilagunnah (lebur tanpa dengung)."
+  },
+  {
+    "id": 6,
+    "elemen": "Al-Qur'an Hadis",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Aisyah sedang belajar menulis kalimat berbahasa Arab yang memuat huruf <span class='arabic'>ر</span> dan <span class='arabic'>ز</span> di tengah kata. Ia memperhatikan bahwa kedua huruf tersebut tersambung dengan huruf sebelumnya, tetapi terpisah dengan huruf sesudahnya.",
+    "pertanyaan": "Kesimpulan yang tepat mengenai kaidah penulisan huruf tersebut adalah ....",
+    "pilihan": [
+      "Huruf ra dan zai termasuk 6 huruf yang tidak dapat menyambung ke kiri",
+      "Huruf ra dan zai hanya boleh ditulis di akhir kalimat saja",
+      "Semua huruf hijaiyah tidak dapat disambung apabila berharakat kasrah"
+    ],
+    "jawaban": "Huruf ra dan zai termasuk 6 huruf yang tidak dapat menyambung ke kiri",
+    "pembahasan": "Enam huruf hijaiyah (ا د ذ ر ز و) hanya dapat disambung dengan huruf sebelumnya dan tidak bisa menyambung ke huruf sesudahnya."
+  },
+  {
+    "id": 7,
+    "elemen": "Al-Qur'an Hadis",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Tim lomba cerdas cermat SD Harapan Bangsa berhasil meraih juara pertama tingkat kabupaten setelah berlatih selama berbulan-bulan.",
+    "pertanyaan": "Sikap yang paling sesuai dengan perintah Allah Swt. pada ayat terakhir Surah An-Nashr ketika meraih keberhasilan tersebut adalah ....",
+    "pilihan": [
+      "Bertasbih memuji Allah Swt. dan memohon ampunan kepada-Nya",
+      "Membanggakan kepintaran diri sendiri di hadapan peserta lain",
+      "Berhenti belajar karena merasa sudah paling menguasai materi"
+    ],
+    "jawaban": "Bertasbih memuji Allah Swt. dan memohon ampunan kepada-Nya",
+    "pembahasan": "Surah An-Nashr ayat 3 memerintahkan orang beriman untuk bertasbih memuji Allah dan beristigfar saat mendapat pertolongan/kemenangan."
+  },
+  {
+    "id": 8,
+    "elemen": "Al-Qur'an Hadis",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "<table class='table table-bordered table-sm bg-white mb-2'><thead><tr><th>Lafaz</th><th>Pertemuan Huruf</th><th>Hukum Bacaan</th></tr></thead><tbody><tr><td class='arabic'>خَيْرٌ لَّكُمْ</td><td>Dhammatain bertemu <span class='arabic'>ل</span></td><td>Idgham Bilagunnah</td></tr><tr><td class='arabic'>مَنْ يَّشَآءُ</td><td>Nun sukun bertemu <span class='arabic'>ي</span></td><td>...</td></tr></tbody></table>",
+    "pertanyaan": "Analisis hukum bacaan yang tepat untuk mengisi kolom kosong pada tabel di atas adalah ....",
+    "pilihan": [
+      "Idgham Bigunnah karena nun sukun bertemu huruf ya'",
+      "Idgham Bilagunnah karena nun sukun bertemu huruf mim",
+      "Mad Thabi'i karena terdapat huruf alif di akhir kata"
+    ],
+    "jawaban": "Idgham Bigunnah karena nun sukun bertemu huruf ya'",
+    "pembahasan": "Huruf ya' (ي) merupakan salah satu huruf Yanmu (ي ن م و), sehingga nun sukun bertemu ya' dibaca Idgham Bigunnah."
+  },
+  {
+    "id": 9,
+    "elemen": "Akidah",
+    "tipe": "pg",
+    "level": "mudah",
+    "stimulus": "Asmaulhusna adalah nama-nama Allah Swt. yang baik lagi indah yang mencerminkan sifat kesempurnaan-Nya.",
+    "pertanyaan": "Arti dari Asmaulhusna Al-Ghaffar (<span class='arabic'>اَلْغَفَّارُ</span>) adalah Allah Maha ....",
+    "pilihan": [
+      "Pengampun",
+      "Pemberi Karunia",
+      "Lembut"
+    ],
+    "jawaban": "Pengampun",
+    "pembahasan": "Al-Ghaffar artinya Allah Maha Pengampun atas dosa hamba-hamba-Nya yang bertobat."
+  },
+  {
+    "id": 10,
+    "elemen": "Akidah",
+    "tipe": "pg",
+    "level": "mudah",
+    "stimulus": "Allah Swt. melimpahkan nikmat kesehatan, udara, air, dan rezeki kepada seluruh makhluk-Nya secara terus-menerus.",
+    "pertanyaan": "Asmaulhusna yang memiliki arti Allah Maha Pemberi Karunia adalah ....",
+    "pilihan": [
+      "Al-Wahhab",
+      "Al-Fattah",
+      "Al-Latif"
+    ],
+    "jawaban": "Al-Wahhab",
+    "pembahasan": "Al-Wahhab artinya Allah Maha Pemberi Karunia tanpa mengharap balasan dari makhluk-Nya."
+  },
+  {
+    "id": 11,
+    "elemen": "Akidah",
+    "tipe": "pg",
+    "level": "sedang",
+    "stimulus": "<table class='table table-bordered table-sm text-center bg-white mb-2'><thead><tr><th>Asmaulhusna</th><th>Arti</th></tr></thead><tbody><tr><td>Al-Ghaffar</td><td>Maha Pengampun</td></tr><tr><td>Al-Fattah</td><td>...</td></tr><tr><td>Al-Latif</td><td>Maha Lembut</td></tr></tbody></table>",
+    "pertanyaan": "Keterangan arti yang tepat untuk melengkapi Asmaulhusna Al-Fattah pada tabel di atas adalah ....",
+    "pilihan": [
+      "Maha Pembuka Rahmat / Jalan Keluar",
+      "Maha Pencipta Alam Semesta",
+      "Maha Mendengar Segala Suara"
+    ],
+    "jawaban": "Maha Pembuka Rahmat / Jalan Keluar",
+    "pembahasan": "Al-Fattah artinya Allah Maha Pembuka pintu rahmat, ilmu, rezeki, dan jalan keluar atas setiap kesulitan."
+  },
+  {
+    "id": 12,
+    "elemen": "Akidah",
+    "tipe": "pg",
+    "level": "sedang",
+    "stimulus": "Perhatikan pernyataan berikut:<br>'Kasih sayang dan pertolongan Allah Swt. diberikan kepada hamba-Nya dengan penuh kehalusan serta menjangkau hal-hal yang paling tersembunyi.'",
+    "pertanyaan": "Pernyataan tersebut menjelaskan makna dari Asmaulhusna ....",
+    "pilihan": [
+      "Al-Latif",
+      "Al-Ghaffar",
+      "Al-Wahhab"
+    ],
+    "jawaban": "Al-Latif",
+    "pembahasan": "Al-Latif artinya Allah Maha Lembut atau Maha Halus dalam memberikan kasih sayang dan pertolongan."
+  },
+  {
+    "id": 13,
+    "elemen": "Akidah",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Seorang hamba pernah melakukan kesalahan di masa lalu. Namun, ia menyesali perbuatannya, berjanji tidak mengulanginya, dan bersungguh-sungguh memohon ampunan kepada Allah Swt.",
+    "pertanyaan": "Keyakinan bahwa Allah Swt. akan menerima tobat hamba tersebut bersandar pada pemahaman Asmaulhusna ....",
+    "pilihan": [
+      "Al-Ghaffar",
+      "Al-Fattah",
+      "Al-Latif"
+    ],
+    "jawaban": "Al-Ghaffar",
+    "pembahasan": "Allah bersifat Al-Ghaffar (Maha Pengampun), artinya pintu ampunan-Nya selalu terbuka bagi hamba yang bertobat."
+  },
+  {
+    "id": 14,
+    "elemen": "Akidah",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Bacalah ilustrasi berikut:<br>'Pak Hasan mengalami kesulitan ekonomi karena usahanya sempat sepi. Ia tetap berdoa dan berusaha mencari cara baru hingga akhirnya Allah Swt. membukakan pintu rezeki melalui pekerjaan yang halal.'",
+    "pertanyaan": "Kisah tersebut merupakan bukti nyata dari sifat Allah Swt. dalam Asmaulhusna ....",
+    "pilihan": [
+      "Al-Fattah",
+      "Al-Ghaffar",
+      "Al-Latif"
+    ],
+    "jawaban": "Al-Fattah",
+    "pembahasan": "Al-Fattah bermakna Allah Maha Pembuka jalan keluar dari berbagai kesulitan dan pembuka pintu rezeki."
+  },
+  {
+    "id": 15,
+    "elemen": "Akidah",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Perhatikan perbedaan makna berikut:<br>1) Memberi karunia terus-menerus tanpa mengharap imbalan<br>2) Membukakan pintu ilmu dan jalan keluar dari kesusahan<br>3) Memberikan pertolongan secara halus dan penuh kelembutan",
+    "pertanyaan": "Urutan Asmaulhusna yang sesuai dengan ketiga keterangan di atas secara berturut-turut adalah ....",
+    "pilihan": [
+      "Al-Wahhab, Al-Fattah, Al-Latif",
+      "Al-Fattah, Al-Wahhab, Al-Ghaffar",
+      "Al-Latif, Al-Ghaffar, Al-Wahhab"
+    ],
+    "jawaban": "Al-Wahhab, Al-Fattah, Al-Latif",
+    "pembahasan": "(1) Al-Wahhab = Maha Pemberi Karunia, (2) Al-Fattah = Maha Pembuka Rahmat/Jalan Keluar, (3) Al-Latif = Maha Lembut."
+  },
+  {
+    "id": 16,
+    "elemen": "Akidah",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Akar pohon di dalam tanah yang gelap tetap mampu menyerap air dan nutrisi sehingga tanaman tumbuh subur dan berbuah manis untuk dinikmati manusia.",
+    "pertanyaan": "Fenomena alam yang bekerja secara halus dan tersembunyi tersebut menunjukkan sifat Allah Swt., yaitu ....",
+    "pilihan": [
+      "Al-Latif",
+      "Al-Ghaffar",
+      "Al-Fattah"
+    ],
+    "jawaban": "Al-Latif",
+    "pembahasan": "Al-Latif menunjukkan bahwa kasih sayang dan pengaturan Allah Swt. menjangkau hal-hal yang paling halus dan tersembunyi."
+  },
+  {
+    "id": 17,
+    "elemen": "Akhlak",
+    "tipe": "pg",
+    "level": "mudah",
+    "stimulus": "Setiap anak muslim diwajibkan untuk berbakti dan berbuat baik kepada ayah serta ibunya.",
+    "pertanyaan": "Istilah dalam ajaran Islam untuk perilaku berbakti kepada kedua orang tua adalah ....",
+    "pilihan": [
+      "Birrul Walidain",
+      "Husnuzan",
+      "Silaturahmi"
+    ],
+    "jawaban": "Birrul Walidain",
+    "pembahasan": "Birrul Walidain artinya berbakti dan berbuat baik kepada kedua orang tua (ayah dan ibu)."
+  },
+  {
+    "id": 18,
+    "elemen": "Akhlak",
+    "tipe": "pg",
+    "level": "mudah",
+    "stimulus": "Dalam kehidupan bermasyarakat dan berkeluarga, kita mengenal istilah saudara dan kerabat.",
+    "pertanyaan": "Pengertian kerabat dalam kehidupan keluarga adalah ....",
+    "pilihan": [
+      "Sanak saudara yang memiliki hubungan kekeluargaan atau pertalian darah",
+      "Teman sebangku yang belajar bersama di dalam satu kelas",
+      "Tetangga yang tinggal di desa atau kota yang berbeda"
+    ],
+    "jawaban": "Sanak saudara yang memiliki hubungan kekeluargaan atau pertalian darah",
+    "pembahasan": "Kerabat adalah sanak saudara yang memiliki hubungan kekeluargaan atau pertalian darah, seperti kakek, nenek, paman, bibi, dan sepupu."
+  },
+  {
+    "id": 19,
+    "elemen": "Akhlak",
+    "tipe": "pg",
+    "level": "sedang",
+    "stimulus": "Pensil warna milik Salman tidak sengaja dipatahkan oleh teman sebangkunya saat menggambar. Temannya segera meminta maaf dengan wajah menyesal.",
+    "pertanyaan": "Sikap Salman yang mencerminkan keteladanan Asmaulhusna Al-Ghaffar adalah ....",
+    "pilihan": [
+      "Memaafkan kesalahan temannya dengan lapang dada tanpa menyimpan dendam",
+      "Memarahi temannya di depan seluruh siswa di dalam kelas",
+      "Membalas mematahkan alat tulis milik temannya tersebut"
+    ],
+    "jawaban": "Memaafkan kesalahan temannya dengan lapang dada tanpa menyimpan dendam",
+    "pembahasan": "Meneladani Al-Ghaffar diwujudkan dengan sifat pemaaf dan berlapang dada atas kesalahan orang lain."
+  },
+  {
+    "id": 20,
+    "elemen": "Akhlak",
+    "tipe": "pg",
+    "level": "sedang",
+    "stimulus": "Ketika ibu sedang sibuk merapikan ruang tamu, Zahra melihat adik kecilnya menangis karena mainannya tersangkut di bawah meja.",
+    "pertanyaan": "Contoh perilaku baik kepada saudara yang sebaiknya dilakukan Zahra adalah ....",
+    "pilihan": [
+      "Membantu mengambilkan mainan adik dengan penuh kasih sayang",
+      "Membiarkan adik menangis keras agar ibu segera datang",
+      "Menyembunyikan mainan adik supaya tidak dimainkan lagi"
+    ],
+    "jawaban": "Membantu mengambilkan mainan adik dengan penuh kasih sayang",
+    "pembahasan": "Akhlak terpuji kepada saudara di antaranya menyayangi adik dan saling membantu saat saudara mengalami kesulitan."
+  },
+  {
+    "id": 21,
+    "elemen": "Akhlak",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Bacalah kisah berikut:<br>'Nadia membawa bekal kue cukup banyak ke sekolah. Ia membagikan kue tersebut kepada teman-temannya dengan ikhlas tanpa mengharap pujian ataupun balasan apa pun.'",
+    "pertanyaan": "Perilaku Nadia tersebut merupakan bentuk keteladanan terhadap Asmaulhusna ....",
+    "pilihan": [
+      "Al-Wahhab",
+      "Al-Ghaffar",
+      "Al-Fattah"
+    ],
+    "jawaban": "Al-Wahhab",
+    "pembahasan": "Gemar memberi dan berbagi kepada sesama dengan tulus ikhlas tanpa mengharap imbalan mencerminkan sifat Al-Wahhab."
+  },
+  {
+    "id": 22,
+    "elemen": "Akhlak",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Rizki menemui soal matematika yang sangat sulit saat belajar di rumah. Namun, ia tidak putus asa, tetap tekun berlatih, dan berdoa memohon kemudahan kepada Allah Swt.",
+    "pertanyaan": "Sikap positif Rizki dalam menghadapi kesulitan belajar tersebut meneladani Asmaulhusna ....",
+    "pilihan": [
+      "Al-Fattah",
+      "Al-Latif",
+      "Al-Ghaffar"
+    ],
+    "jawaban": "Al-Fattah",
+    "pembahasan": "Meneladani Al-Fattah ditunjukkan dengan sikap optimis, tekun berikhtiar, dan tidak mudah berputus asa saat menemui kesulitan."
+  },
+  {
+    "id": 23,
+    "elemen": "Akhlak",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Saat pulang sekolah, Hasan melihat ibunya sedang kelelahan mencuci piring di dapur, sementara ayah sedang membersihkan halaman rumah. Di sisi lain, teman-teman Hasan mengajaknya langsung bermain bola.",
+    "pertanyaan": "Tindakan Hasan yang paling tepat sebagai wujud Birrul Walidain pada situasi tersebut adalah ....",
+    "pilihan": [
+      "Mengucapkan salam, mengganti seragam, lalu membantu pekerjaan orang tua terlebih dahulu",
+      "Langsung pergi bermain bola tanpa berpamitan kepada ayah dan ibu",
+      "Meminta ibu segera menyiapkan makanan sambil berbicara dengan nada tinggi"
+    ],
+    "jawaban": "Mengucapkan salam, mengganti seragam, lalu membantu pekerjaan orang tua terlebih dahulu",
+    "pembahasan": "Wujud Birrul Walidain di rumah adalah bertutur kata santun, berpamitan, dan membantu meringankan pekerjaan orang tua."
+  },
+  {
+    "id": 24,
+    "elemen": "Akhlak",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Di rumah keluarga Pak Budi, kakak ingin menonton acara pengetahuan alam di televisi, sedangkan adik ingin menonton film kartun pada jam yang sama sehingga hampir terjadi pertengkaran.",
+    "pertanyaan": "Cara terbaik menyelesaikan perbedaan pendapat tersebut agar keharmonisan keluarga tetap terjaga adalah ....",
+    "pilihan": [
+      "Berdiskusi dengan kepala dingin dan berbagi jadwal menonton secara bergantian",
+      "Memperebutkan remot televisi hingga salah satu menangis",
+      "Saling mendiamkan dan tidak mau berbicara selama beberapa hari"
+    ],
+    "jawaban": "Berdiskusi dengan kepala dingin dan berbagi jadwal menonton secara bergantian",
+    "pembahasan": "Keharmonisan keluarga dijaga dengan sikap saling menghargai, mengalah demi kebaikan, dan bermusyawarah dengan kepala dingin."
+  },
+  {
+    "id": 25,
+    "elemen": "Fikih",
+    "tipe": "pg",
+    "level": "mudah",
+    "stimulus": "Selain salat fardu lima waktu, umat Islam dianjurkan mengerjakan berbagai salat sunah untuk menambah pahala.",
+    "pertanyaan": "Pengertian dari salat sunah Rawatib adalah salat sunah yang dikerjakan ....",
+    "pilihan": [
+      "Mengiringi salat fardu lima waktu, baik sebelum maupun sesudahnya",
+      "Pada pagi hari ketika matahari mulai naik setinggi tombak",
+      "Pada malam hari setelah bangun tidur di sepertiga malam"
+    ],
+    "jawaban": "Mengiringi salat fardu lima waktu, baik sebelum maupun sesudahnya",
+    "pembahasan": "Salat sunah Rawatib adalah salat sunah yang mengiringi salat fardu lima waktu (sebelum atau sesudah salat fardu)."
+  },
+  {
+    "id": 26,
+    "elemen": "Fikih",
+    "tipe": "pg",
+    "level": "mudah",
+    "stimulus": "Salat sunah Rawatib terbagi menjadi dua macam berdasarkan waktu pelaksanaannya terhadap salat fardu.",
+    "pertanyaan": "Salat sunah Rawatib yang dikerjakan sebelum melaksanakan salat fardu disebut salat Rawatib ....",
+    "pilihan": [
+      "Qabliyah",
+      "Ba'diyah",
+      "Tahiyatul masjid"
+    ],
+    "jawaban": "Qabliyah",
+    "pembahasan": "Rawatib Qabliyah adalah salat sunah yang dikerjakan sebelum salat fardu, sedangkan Ba'diyah dikerjakan sesudah salat fardu."
+  },
+  {
+    "id": 27,
+    "elemen": "Fikih",
+    "tipe": "pg",
+    "level": "sedang",
+    "stimulus": "Setelah selesai melaksanakan salat fardu Zuhur berjamaah di masjid, Fadil berdiri kembali untuk mengerjakan salat sunah dua rakaat.",
+    "pertanyaan": "Salat sunah dua rakaat yang dikerjakan Fadil sesudah salat Zuhur tersebut dinamakan salat Rawatib ....",
+    "pilihan": [
+      "Ba'diyah",
+      "Qabliyah",
+      "Duha"
+    ],
+    "jawaban": "Ba'diyah",
+    "pembahasan": "Salat sunah Rawatib yang dikerjakan sesudah salat fardu disebut salat Rawatib Ba'diyah."
+  },
+  {
+    "id": 28,
+    "elemen": "Fikih",
+    "tipe": "pg",
+    "level": "sedang",
+    "stimulus": "Pada waktu istirahat pertama di sekolah sekitar pukul 09.30 pagi, siswa kelas IV diajak guru agama melaksanakan salat sunah di musala sekolah.",
+    "pertanyaan": "Waktu pelaksanaan salat Duha yang benar adalah pada pagi hari sejak ....",
+    "pilihan": [
+      "Matahari terbit naik setinggi tombak hingga menjelang waktu Zuhur",
+      "Terbit fajar sadik hingga matahari terbit di ufuk timur",
+      "Matahari terbenam di ufuk barat hingga hilangnya mega merah"
+    ],
+    "jawaban": "Matahari terbit naik setinggi tombak hingga menjelang waktu Zuhur",
+    "pembahasan": "Waktu salat Duha dimulai sejak matahari naik setinggi tombak (sekitar pukul 07.00) sampai menjelang waktu Zuhur."
+  },
+  {
+    "id": 29,
+    "elemen": "Fikih",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Pak Ridwan tidur lebih awal setelah salat Isya. Pada pukul 03.00 dini hari, beliau terbangun dari tidurnya, mengambil air wudu, lalu melaksanakan salat sunah dua rakaat.",
+    "pertanyaan": "Syarat utama waktu pelaksanaan salat Tahajud yang membedakannya dengan salat sunah malam lainnya adalah ....",
+    "pilihan": [
+      "Dilaksanakan pada malam hari setelah bangun tidur sebelum terbit fajar",
+      "Dilaksanakan pada pagi hari sebelum berangkat bekerja",
+      "Dilaksanakan sesudah salat Subuh sambil menunggu matahari terbit"
+    ],
+    "jawaban": "Dilaksanakan pada malam hari setelah bangun tidur sebelum terbit fajar",
+    "pembahasan": "Salat Tahajud dikerjakan pada malam hari setelah salat Isya hingga menjelang Subuh dengan syarat dilakukan setelah bangun tidur."
+  },
+  {
+    "id": 30,
+    "elemen": "Fikih",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "<table class='table table-bordered table-sm bg-white mb-2'><thead><tr><th>Kegiatan Ibadah</th><th>Keterangan Waktu</th></tr></thead><tbody><tr><td>1. Salat dua rakaat pukul 08.00 pagi tanpa tidur sebelumnya</td><td>Salat Duha</td></tr><tr><td>2. Salat dua rakaat pukul 02.30 malam setelah bangun tidur</td><td>...</td></tr><tr><td>3. Salat dua rakaat tepat sebelum iqamah salat Subuh</td><td>Rawatib Qabliyah</td></tr></tbody></table>",
+    "pertanyaan": "Nama salat sunah yang tepat untuk melengkapi nomor 2 pada tabel di atas adalah ....",
+    "pilihan": [
+      "Salat Tahajud",
+      "Salat Rawatib Ba'diyah",
+      "Salat Duha"
+    ],
+    "jawaban": "Salat Tahajud",
+    "pembahasan": "Salat sunah yang dikerjakan pada sepertiga malam setelah bangun tidur adalah Salat Tahajud."
+  },
+  {
+    "id": 31,
+    "elemen": "Fikih",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Perhatikan beberapa pernyataan waktu salat berikut:<br>1) Dikerjakan sebelum salat fardu dikerjakan<br>2) Dikerjakan sesudah salat fardu selesai<br>3) Dikerjakan pada pagi hari menjelang Zuhur<br>4) Dikerjakan di sepertiga malam terakhir setelah tidur",
+    "pertanyaan": "Perbedaan ciri waktu antara salat Rawatib Qabliyah dan salat Rawatib Ba'diyah secara berurutan ditunjukkan oleh nomor ....",
+    "pilihan": [
+      "1 dan 2",
+      "2 dan 3",
+      "3 dan 4"
+    ],
+    "jawaban": "1 dan 2",
+    "pembahasan": "Rawatib Qabliyah dilakukan sebelum salat fardu (1), sedangkan Rawatib Ba'diyah dilakukan sesudah salat fardu (2)."
+  },
+  {
+    "id": 32,
+    "elemen": "Fikih",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Amina ingin membiasakan dua salat sunah harian. Salat pertama dikerjakan pada pukul 03.30 dini hari setelah bangun tidur, dan salat kedua dikerjakan pada pukul 09.00 pagi saat jam istirahat sekolah.",
+    "pertanyaan": "Pasangan salat sunah yang dikerjakan Amina secara berurutan adalah ....",
+    "pilihan": [
+      "Salat Tahajud dan Salat Duha",
+      "Salat Duha dan Salat Tahajud",
+      "Salat Rawatib Qabliyah dan Salat Rawatib Ba'diyah"
+    ],
+    "jawaban": "Salat Tahajud dan Salat Duha",
+    "pembahasan": "Pukul 03.30 dini hari setelah bangun tidur adalah waktu Salat Tahajud, sedangkan pukul 09.00 pagi adalah waktu Salat Duha."
+  },
+  {
+    "id": 33,
+    "elemen": "Sejarah Peradaban Islam",
+    "tipe": "pg",
+    "level": "mudah",
+    "stimulus": "Menjelang usia 40 tahun, Nabi Muhammad saw. sering menyendiri untuk beribadah dan merenung (bertahannus) di sebuah bukit di Kota Makkah.",
+    "pertanyaan": "Tempat Nabi Muhammad saw. menerima wahyu pertama dari Allah Swt. melalui Malaikat Jibril adalah ....",
+    "pilihan": [
+      "Gua Hira",
+      "Gua Tsur",
+      "Masjid Nabawi"
+    ],
+    "jawaban": "Gua Hira",
+    "pembahasan": "Nabi Muhammad saw. menerima wahyu pertama (Surah Al-'Alaq ayat 1–5) di Gua Hira yang terletak di Jabal Nur."
+  },
+  {
+    "id": 34,
+    "elemen": "Sejarah Peradaban Islam",
+    "tipe": "pg",
+    "level": "mudah",
+    "stimulus": "Pada awal masa kenabian, Rasulullah saw. menyampaikan ajaran Islam secara bertahap melalui dua strategi dakwah.",
+    "pertanyaan": "Dakwah Nabi Muhammad saw. yang dilakukan secara sembunyi-sembunyi kepada keluarga dan sahabat terdekat disebut dakwah ....",
+    "pilihan": [
+      "Sirriyah",
+      "Jahriyah",
+      "Hijriyah"
+    ],
+    "jawaban": "Sirriyah",
+    "pembahasan": "Dakwah Sirriyah berarti dakwah secara sembunyi-sembunyi kepada keluarga dan sahabat terdekat selama sekitar 3 tahun."
+  },
+  {
+    "id": 35,
+    "elemen": "Sejarah Peradaban Islam",
+    "tipe": "pg",
+    "level": "sedang",
+    "stimulus": "Setelah tiga tahun berdakwah secara sembunyi-sembunyi dan fondasi keimanan para sahabat awal sudah kuat, turunlah perintah Allah Swt. dalam Surah Al-Hijr ayat 94.",
+    "pertanyaan": "Strategi dakwah yang dilakukan Nabi Muhammad saw. secara terbuka kepada seluruh masyarakat Makkah disebut dakwah ....",
+    "pilihan": [
+      "Jahriyah",
+      "Sirriyah",
+      "Tarbiyah"
+    ],
+    "jawaban": "Jahriyah",
+    "pembahasan": "Dakwah Jahriyah artinya dakwah secara terang-terangan atau terbuka kepada seluruh masyarakat."
+  },
+  {
+    "id": 36,
+    "elemen": "Sejarah Peradaban Islam",
+    "tipe": "pg",
+    "level": "sedang",
+    "stimulus": "Pada malam 17 Ramadan saat Nabi Muhammad saw. berusia 40 tahun, Malaikat Jibril datang menyampaikan wahyu pertama di Gua Hira.",
+    "pertanyaan": "Wahyu pertama yang diturunkan Allah Swt. kepada Nabi Muhammad saw. adalah Surah ....",
+    "pilihan": [
+      "Al-'Alaq ayat 1–5",
+      "An-Nashr ayat 1–3",
+      "Al-Kausar ayat 1–3"
+    ],
+    "jawaban": "Al-'Alaq ayat 1–5",
+    "pembahasan": "Wahyu pertama yang diterima Nabi Muhammad saw. di Gua Hira adalah Surah Al-'Alaq ayat 1 sampai 5."
+  },
+  {
+    "id": 37,
+    "elemen": "Sejarah Peradaban Islam",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "<table class='table table-bordered table-sm bg-white mb-2'><thead><tr><th>Tahap Dakwah</th><th>Sasaran Dakwah</th><th>Tujuan Utama</th></tr></thead><tbody><tr><td>Dakwah Sirriyah</td><td>Keluarga dan sahabat terdekat</td><td>Menguatkan fondasi iman umat Islam awal</td></tr><tr><td>Dakwah Jahriyah</td><td>Seluruh masyarakat Makkah</td><td>...</td></tr></tbody></table>",
+    "pertanyaan": "Keterangan yang tepat untuk melengkapi tujuan utama Dakwah Jahriyah pada tabel di atas adalah ....",
+    "pilihan": [
+      "Menyampaikan risalah Islam secara terbuka kepada seluruh lapisan masyarakat",
+      "Menyembunyikan ajaran Islam agar tidak diketahui penduduk Makkah",
+      "Memindahkan seluruh penduduk Makkah ke negeri Yaman"
+    ],
+    "jawaban": "Menyampaikan risalah Islam secara terbuka kepada seluruh lapisan masyarakat",
+    "pembahasan": "Dakwah Jahriyah bertujuan menyampaikan ajaran Islam secara terang-terangan kepada seluruh masyarakat luas."
+  },
+  {
+    "id": 38,
+    "elemen": "Sejarah Peradaban Islam",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Rasulullah saw. tidak langsung berdakwah di tempat keramaian pada hari pertama kenabian, melainkan memulai dari orang-orang terdekat selama tiga tahun sebelum berdakwah secara terbuka.",
+    "pertanyaan": "Hikmah utama yang dapat disimpulkan dari tahapan strategi dakwah Nabi Muhammad saw. tersebut adalah ....",
+    "pilihan": [
+      "Perjuangan kebaikan memerlukan perencanaan matang, bertahap, dan penuh kebijaksanaan",
+      "Kebaikan hanya boleh disampaikan kepada anggota keluarga saja",
+      "Setiap tugas penting harus dikerjakan dengan terburu-buru tanpa rencana"
+    ],
+    "jawaban": "Perjuangan kebaikan memerlukan perencanaan matang, bertahap, dan penuh kebijaksanaan",
+    "pembahasan": "Tahapan dakwah Sirriyah lalu Jahriyah mengajarkan pentingnya perencanaan matang, bertahap, bijaksana, dan penuh kehati-hatian."
+  },
+  {
+    "id": 39,
+    "elemen": "Sejarah Peradaban Islam",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Ketika berdakwah mengajak masyarakat menyembah Allah Swt., Nabi Muhammad saw. sering diejek, dicemooh, bahkan dilempari kotoran oleh kaum kafir Quraisy. Namun beliau tidak membalas keburukan mereka dan justru mendoakan kebaikan.",
+    "pertanyaan": "Sikap terpuji Rasulullah saw. yang tercermin dari kisah tersebut adalah ....",
+    "pilihan": [
+      "Sabar, tabah, dan pemaaf terhadap orang yang menyakiti",
+      "Mudah marah dan membalas perbuatan buruk dengan setimpal",
+      "Menyerah dari tugas dakwah karena merasa sedih"
+    ],
+    "jawaban": "Sabar, tabah, dan pemaaf terhadap orang yang menyakiti",
+    "pembahasan": "Rasulullah saw. selalu sabar, tabah, pemaaf, dan mendoakan hidayah bagi orang-orang yang memusuhinya."
+  },
+  {
+    "id": 40,
+    "elemen": "Sejarah Peradaban Islam",
+    "tipe": "pg",
+    "level": "susah",
+    "stimulus": "Dina menjadi ketua kelompok piket kelas. Saat mengajak teman-temannya membersihkan kelas, ada beberapa teman yang mengejek dan menolak membantu. Dina tidak marah, tetap tersenyum, dan melanjutkan tugasnya dengan ikhlas.",
+    "pertanyaan": "Tindakan Dina tersebut meneladani sikap Rasulullah saw. dalam menghadapi tantangan, yaitu ....",
+    "pilihan": [
+      "Ketabahan dan keteguhan pendirian dalam menjalankan kebaikan",
+      "Sikap acuh tak acuh terhadap kebersihan lingkungan kelas",
+      "Keinginan untuk dipuji oleh guru di depan teman-temannya"
+    ],
+    "jawaban": "Ketabahan dan keteguhan pendirian dalam menjalankan kebaikan",
+    "pembahasan": "Dina meneladani ketabahan, kesabaran, dan keteguhan pendirian Rasulullah saw. ketika mendapat ejekan saat berbuat kebaikan."
+  },
+  {
+    "id": 41,
+    "elemen": "Al-Qur'an Hadis",
+    "tipe": "isian",
+    "level": "mudah",
+    "stimulus": "Surah An-Nashr merupakan surah ke-110 dalam Al-Qur'an yang terdiri atas tiga ayat.",
+    "pertanyaan": "Nama Surah An-Nashr memiliki arti ....",
+    "pilihan": [],
+    "jawaban": "Pertolongan",
+    "pembahasan": "An-Nashr artinya Pertolongan."
+  },
+  {
+    "id": 42,
+    "elemen": "Al-Qur'an Hadis",
+    "tipe": "isian",
+    "level": "susah",
+    "stimulus": "Dalam ilmu tajwid, hukum bacaan Idgham terbagi menjadi dua, yaitu Idgham Bigunnah dan Idgham Bilagunnah.",
+    "pertanyaan": "Hukum bacaan nun sukun atau tanwin yang melebur ke huruf sesudahnya tanpa disertai dengung disebut Idgham ....",
+    "pilihan": [],
+    "jawaban": "Bilagunnah",
+    "pembahasan": "Idgham Bilagunnah dibaca melebur tanpa dengung (hurufnya lam dan ra)."
+  },
+  {
+    "id": 43,
+    "elemen": "Akidah",
+    "tipe": "isian",
+    "level": "sedang",
+    "stimulus": "Allah Swt. senantiasa mengampuni dosa hamba-hamba-Nya yang bersungguh-sungguh memohon ampunan.",
+    "pertanyaan": "Asmaulhusna yang artinya Allah Maha Pengampun adalah ....",
+    "pilihan": [],
+    "jawaban": "Al-Ghaffar",
+    "pembahasan": "Al-Ghaffar artinya Allah Maha Pengampun."
+  },
+  {
+    "id": 44,
+    "elemen": "Akidah",
+    "tipe": "isian",
+    "level": "susah",
+    "stimulus": "Allah Swt. membukakan pintu rahmat, ilmu, rezeki, dan jalan keluar atas setiap kesulitan yang dialami hamba-Nya.",
+    "pertanyaan": "Asmaulhusna yang memiliki arti Allah Maha Pembuka rahmat atau jalan keluar adalah ....",
+    "pilihan": [],
+    "jawaban": "Al-Fattah",
+    "pembahasan": "Al-Fattah artinya Allah Maha Pembuka rahmat dan jalan keluar."
+  },
+  {
+    "id": 45,
+    "elemen": "Akhlak",
+    "tipe": "isian",
+    "level": "mudah",
+    "stimulus": "Setiap anak wajib menghormati, mematuhi nasihat baik, dan mendoakan ayah serta ibunya.",
+    "pertanyaan": "Perilaku berbakti dan berbuat baik kepada kedua orang tua dalam Islam disebut Birrul ....",
+    "pilihan": [],
+    "jawaban": "Walidain",
+    "pembahasan": "Berbakti kepada kedua orang tua disebut Birrul Walidain."
+  },
+  {
+    "id": 46,
+    "elemen": "Akhlak",
+    "tipe": "isian",
+    "level": "susah",
+    "stimulus": "Selain kepada orang tua dan saudara kandung, kita juga harus menjaga silaturahmi dengan kakek, nenek, paman, bibi, dan sepupu.",
+    "pertanyaan": "Sanak saudara yang memiliki hubungan kekeluargaan atau pertalian darah disebut ....",
+    "pilihan": [],
+    "jawaban": "Kerabat",
+    "pembahasan": "Kerabat adalah sanak saudara yang memiliki hubungan kekeluargaan atau pertalian darah."
+  },
+  {
+    "id": 47,
+    "elemen": "Fikih",
+    "tipe": "isian",
+    "level": "sedang",
+    "stimulus": "Salat sunah Rawatib adalah salat sunah yang dikerjakan mengiringi salat fardu lima waktu.",
+    "pertanyaan": "Salat sunah Rawatib yang dikerjakan sesudah salat fardu disebut salat Rawatib ....",
+    "pilihan": [],
+    "jawaban": "Ba'diyah",
+    "pembahasan": "Salat sunah Rawatib yang dikerjakan sesudah salat fardu disebut Ba'diyah."
+  },
+  {
+    "id": 48,
+    "elemen": "Fikih",
+    "tipe": "isian",
+    "level": "susah",
+    "stimulus": "Pada waktu pagi hari sejak matahari naik setinggi tombak hingga menjelang Zuhur, umat Islam dianjurkan melaksanakan salat sunah.",
+    "pertanyaan": "Nama salat sunah yang dikerjakan pada pagi hari menjelang waktu Zuhur adalah salat ....",
+    "pilihan": [],
+    "jawaban": "Duha",
+    "pembahasan": "Salat Duha dilaksanakan pada pagi hari sejak matahari naik setinggi tombak hingga menjelang Zuhur."
+  },
+  {
+    "id": 49,
+    "elemen": "Sejarah Peradaban Islam",
+    "tipe": "isian",
+    "level": "sedang",
+    "stimulus": "Saat berusia 40 tahun, Nabi Muhammad saw. menyendiri di Jabal Nur hingga menerima wahyu pertama dari Malaikat Jibril.",
+    "pertanyaan": "Nama tempat Nabi Muhammad saw. menerima wahyu pertama adalah Gua ....",
+    "pilihan": [],
+    "jawaban": "Hira",
+    "pembahasan": "Nabi Muhammad saw. menerima wahyu pertama di Gua Hira."
+  },
+  {
+    "id": 50,
+    "elemen": "Sejarah Peradaban Islam",
+    "tipe": "isian",
+    "level": "susah",
+    "stimulus": "Setelah berdakwah secara sembunyi-sembunyi selama tiga tahun, Rasulullah saw. mulai menyampaikan Islam secara terbuka kepada seluruh penduduk Makkah.",
+    "pertanyaan": "Strategi dakwah Nabi Muhammad saw. yang dilakukan secara terang-terangan disebut dakwah ....",
+    "pilihan": [],
+    "jawaban": "Jahriyah",
+    "pembahasan": "Dakwah secara terang-terangan disebut dakwah Jahriyah."
+  }
+]
